@@ -1,5 +1,23 @@
 [
   {
+    "id": "poulet-pomme-de-terre-mx23fksz",
+    "title": "Poulet pomme de terre",
+    "image": "images/poulet-pomme-de-terre-mx23fksz.jpg",
+    "categories": [],
+    "ingredients": [
+      {
+        "ingredientId": "poulet",
+        "quantity": ""
+      },
+      {
+        "ingredientId": "pomme-de-terre",
+        "quantity": ""
+      }
+    ],
+    "steps": [],
+    "createdAt": "2026-11-29T17:08:45.203Z"
+  },
+  {
     "id": "creole-gumbo-mwv9nuye",
     "title": "Creole gumbo",
     "image": null,
