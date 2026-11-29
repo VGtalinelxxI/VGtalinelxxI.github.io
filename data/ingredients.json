@@ -486,5 +486,9 @@
   {
     "id": "bouillon-de-boeuf",
     "name": "Bouillon de boeuf"
+  },
+  {
+    "id": "citronelle",
+    "name": "Citronelle"
   }
 ]
